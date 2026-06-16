@@ -1,0 +1,6 @@
+{
+  "name": "EVE Onboarding",
+  "description": "Interactive, premium onboarding system with verification, custom avatars, location filtering, and client/cloud sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
